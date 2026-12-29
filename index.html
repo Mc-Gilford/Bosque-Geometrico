@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Propuesta visual de McGilford Studio para Bosque Geométrico, refugio de cabañas en Tepoztlán.">
+<meta name="theme-color" content="#101611"><meta name="robots" content="noindex, nofollow">
+<title>Bosque Geométrico | Un refugio fuera del tiempo</title>
+<link rel="stylesheet" href="./css/main.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/aerial.jpg">
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="header" id="header">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="container header__inner">
+    <a class="brand" href="#inicio" aria-label="Bosque Geométrico, inicio"><img src="./assets/wordmark.png" alt="Bosque Geométrico" width="1400" height="187"></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    <nav id="nav" class="nav" aria-label="Navegación principal">
+      <a href="#cabanas">Cabañas</a><a href="#experiencias">Experiencias</a><a href="#masajes">Masajes</a><a href="#pet-friendly">Pet friendly</a><a href="#visita">Tu visita</a>
+      <a class="btn btn--gold nav__cta" data-icon="calendar" href="#reservas">Reservar</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero__visual hero-slider" id="hero-slider" aria-label="Fotografías del bosque"></div><div class="hero__overlay"></div><div class="particles" data-particles aria-hidden="true"></div>
+    <div class="container hero__content">
+      <p class="eyebrow hero-enter" data-field="hero.kicker">TEPOZTLÁN · MORELOS</p>
+      <h1 id="hero-title" class="hero-enter"><span data-field="hero.title">Un refugio</span><em data-field="hero.subtitle">fuera del tiempo.</em></h1>
+      <p class="hero__copy hero-enter" data-field="hero.description">Arquitectura geométrica, naturaleza y momentos que se quedan contigo. Desconecta del ruido y despierta entre las montañas.</p>
+      <div class="actions hero-enter"><a class="btn btn--gold" data-icon="cabin" href="#cabanas">Explorar cabañas</a><a class="btn btn--outline" data-icon="sparkles" href="#experiencias">Vivir el bosque</a></div>
+    </div>
+    <div class="container hero__bottom">
+      <div class="hero__facts" id="facts" aria-label="Características del alojamiento"></div>
+      <div class="hero__slider-controls" id="hero-controls" aria-label="Controles de la portada"></div>
+    </div>
+  </section>
+  <section class="section section--booking" id="reservas" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="booking-panel reveal">
+        <div class="booking-heading">
+          <span class="booking-heading__icon" data-icon="calendar" aria-hidden="true"></span>
+          <div><h2 id="booking-title">Tu próxima escapada.</h2><p>Elige las fechas de tu estancia.</p></div>
+        </div>
+        <form class="booking-form" id="booking-form" action="https://us2.cloudbeds.com/es/reservation/1LOu0c/guests" method="get" target="_blank" rel="noopener" aria-label="Consultar disponibilidad">
+          <div class="booking-fields">
+            <div class="booking-field"><label for="checkin">Llegada</label><input id="checkin" name="checkin" type="date" required aria-describedby="booking-status"></div>
+            <div class="booking-field"><label for="checkout">Salida</label><input id="checkout" name="checkout" type="date" required aria-describedby="booking-status"></div>
+            <input type="hidden" name="currency" value="mxn">
+            <input type="hidden" name="widget_source" value="single_property_date_picker">
+            <button type="submit" class="btn btn--gold booking-submit" data-icon="calendar">Ver disponibilidad</button>
+          </div>
+          <div class="booking-meta">
+            <span class="booking-duration" id="booking-status" data-booking-status role="status">Elige tus fechas</span>
+            <span class="booking-note">Consulta tarifas y disponibilidad en el motor oficial.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="section section--forest" id="cabanas" aria-labelledby="cabins-title">
+    <div class="container">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">ELIGE TU EXPERIENCIA</p><h2 id="cabins-title">Tres elementos.<br><em>Un mismo bosque.</em></h2></div>
+        <p>Descubre las zonas Agua, Fuego y Tierra. Cada una ofrece una manera distinta de disfrutar la arquitectura, la privacidad y la naturaleza.</p>
+      </div>
+      <div class="cards" id="zones" aria-label="Zonas de cabañas"></div>
+      <div class="zone-details reveal" id="zone-details" aria-live="polite" hidden></div>
+      <div class="section-actions reveal"><a class="btn btn--dark" data-icon="calendar" href="https://bosquegeometrico.com/precios-de-cabanas/" target="_blank" rel="noopener">Consultar cabañas y tarifas oficiales</a></div>
+    </div>
+  </section>
+  <section class="section section--night" id="experiencias" aria-labelledby="night-title">
+    <div class="starfield" data-stars aria-hidden="true"></div><div class="night-glow" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>
+    <div class="container night-layout">
+      <div class="night-copy reveal">
+        <p class="eyebrow">EXPERIENCIAS EN EL BOSQUE</p>
+        <h2 id="night-title">Bajo un cielo<br><em>de estrellas.</em></h2>
+        <p>Celebra un momento especial entre los árboles. Una cena íntima, una sorpresa romántica y el encanto del bosque al caer la noche.</p>
+        <div class="experience-list" id="experiences-list"></div>
+      </div>
+      <div class="night-visual reveal">
+        <div class="photo-frame"><div class="night-slider" id="night-slider"></div><div class="photo-glow"></div></div>
+        <div class="night-gallery-controls" id="night-controls"></div>
+      </div>
+    </div>
+    <div class="night-horizon" aria-hidden="true"></div>
+  </section>
+  <div class="section section--forest section--services">
+    <div class="container">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">TU ESTANCIA, A TU MANERA</p><h2>El bosque<br><em>a tu ritmo.</em></h2></div>
+        <p>Regálate una pausa de bienestar o disfruta de una escapada en compañía de tu mascota.</p>
+      </div>
+      <div class="service-grid">
+        <section class="service-panel reveal" id="masajes" aria-labelledby="masajes-title"></section>
+        <section class="service-panel reveal" id="pet-friendly" aria-labelledby="pet-friendly-title"></section>
+      </div>
+    </div>
+  </div>
+  <section class="section section--sage" id="visita" aria-labelledby="visit-title">
+    <div class="container visit-layout">
+      <div class="visit-visual reveal"><img src="./assets/forest.webp" alt="Cabaña geométrica entre árboles y escaleras de piedra" loading="lazy" width="1920" height="1279"><span>Entre las montañas de Morelos</span></div>
+      <div class="visit-copy reveal">
+        <p class="eyebrow">PLANEA TU ESCAPADA</p><h2 id="visit-title">El bosque<br><em>te espera.</em></h2>
+        <p>A unos 20 minutos del centro de Tepoztlán, un refugio para adultos y mascotas donde la arquitectura se mezcla con el paisaje.</p>
+        <div class="quick-links" id="visit-links"></div>
+        <a class="btn btn--dark" data-icon="calendar" href="#reservas">Consultar disponibilidad</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer__main"><a class="brand" href="#inicio"><img src="./assets/wordmark.png" alt="Bosque Geométrico" width="1400" height="187"></a><p class="footer-location" data-icon="pin">Tepoztlán, Morelos · México</p><a href="https://bosquegeometrico.com/" target="_blank" rel="noopener">Sitio oficial</a></div>
+  <div class="container footer__legal"><span>Propuesta de rediseño no oficial · McGilford Studio</span><span>Fotografías: sitio oficial de Bosque Geométrico.</span></div>
+</footer>
+<noscript><p class="nojs">Activa JavaScript para explorar las zonas o consulta <a href="https://bosquegeometrico.com/precios-de-cabanas/">el sitio oficial</a>.</p></noscript>
+</body>
+</html>
